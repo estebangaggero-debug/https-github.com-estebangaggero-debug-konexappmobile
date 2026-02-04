@@ -1,0 +1,7 @@
+{
+  "name": "Konex APP Mobile - MVP",
+  "description": "A corporate expense management Progressive Web App (PWA) MVP featuring Supabase integration architecture.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
